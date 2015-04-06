@@ -8,7 +8,7 @@ A short 100+ bio about myself
 ## Skills
 
 ## Educations
-1. Eastern
+1. Eastern Washington University
 2. Community College
 
 ## Experience
