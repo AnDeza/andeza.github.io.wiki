@@ -9,7 +9,7 @@ A short 100+ bio about myself
 * 1.Proficient in Design Programs
 * 2.Excellent Interpersonal Communication Skills
 
-## Educations
+## Education
 1. Eastern Washington University
 2. Community College
 
