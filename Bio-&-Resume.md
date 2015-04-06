@@ -6,8 +6,8 @@ A short 100+ bio about myself
 ## Contact Info
 
 ## Skills
-1.Proficient in Design Programs
-2.Excellent Interpersonal Communication Skills
+* 1.Proficient in Design Programs
+* 2.Excellent Interpersonal Communication Skills
 
 ## Educations
 1. Eastern Washington University
